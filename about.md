@@ -22,9 +22,9 @@ I contribute to some open source projects, develop tools to simplify complex tas
 
 - [Reverse engineered the Password/PACK workings of the GTU/UG4 magic card](https://forum.dangerousthings.com/t/ug4-and-the-pack/28230)
 - [Built an appliance](http://localhost:4000/2026/06/29/apparently-im-pack-man/#molock) to bypass PACK based credential vendor locking
-- Reverse engineered NXP's ISO15693 MUA documentation error solving a long standing tech debt issue re: ICODE DNA while enabling NTAG5 development\
-  **\-** Added functionality to an old product\
-  **\-** Enabled a new product (soon to be two) to reach market
+- Reverse engineered NXP's ISO15693 MUA documentation error solving a long standing tech debt issue re: ICODE DNA while enabling NTAG5 development
+  - Added functionality to an old product
+  - Enabled a new product (soon to be two) to reach market
 - Developed a [cross-platform, desktop application](https://github.com/dangerous-tac0s/global_platform_gui_qt) to simplify smartcard management to lower the access barrier of hardware credentials
 - [NFC Identifier](https://play.google.com/store/apps/details?id=com.dangerousthings.nfcidentifier&hl=en_US) - this helps people understand their NFC credentials v. my employer's product offerings.
 - [Flipper Wedge](https://github.com/DangerousThings/flipper-wedge) allows people to pipe RFID/NFC transponder UID(s) to paired/connected computers
@@ -32,11 +32,25 @@ I contribute to some open source projects, develop tools to simplify complex tas
 - [NDEF Commander](https://play.google.com/store/apps/details?id=com.dangerousthings.ndefcommander) - Allows phones to read/write to sector 1 (ie, NTAGi2c 2k; respect the PAK) and also launch MIME records adding the ability to serve things like audio and the like from transponders
 - [Magic Commander](https://play.google.com/store/apps/details?id=com.dangerousthings.magiccommander) - Allows Android phones to configure some magic transponders including the UG4/UMC--a first.
 
+#### Software/Design
+
+- DT Design System: provides a harmonized, cross platform experience
+- DT Storefront Migration from Woocommerce to React on Shopify
+- Current [DT Partner Map](https://map.dangerousthings.com): self-managed partner listings
+
+### Misc Hardware
+
+- Suggested an antenna geometry change that allowed our engineer to to make an antenna compatible with COB packages
+- Identified the failure mode of the VivoKey Thermo by using a Sous Vide to hold body temperature. This is now standard testing.
+- Automated QC process for in house kitted chip implants
+
 #### Biohacking Related
 
 - Explored categorizing biomagnets by field response through a geometric lense
 - Explored and refined categorization and sorting of implants based on use case
 - Collaborated in the development of aesthetic, glowing, silicone implants
+- Pioneered repeatable methods of extracting chips from [dual-interface](https://forum.dangerousthings.com/t/flexsecure-452-mfp-now-available/28772) and Felica credentials for implant conversion
+- [UHF Implant Researach](https://git.dngr.us/MikeFaith/UHF-Implant-Viability-Exploration)
 
 #### Open Source Contributions
 
