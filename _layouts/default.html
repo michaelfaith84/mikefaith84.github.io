@@ -38,5 +38,19 @@
     </footer>
   </div>
 
+<!-- ponytail: native <dialog> lightbox, no lib. Click image to open, click anywhere/Esc to close. -->
+<dialog id="img-zoom" style="padding:0;border:0;background:transparent;max-width:90vw;max-height:90vh;overflow:hidden">
+  <img style="display:block;margin:0;padding:0;border:0;max-width:90vw;max-height:90vh;object-fit:contain;cursor:zoom-out" alt="">
+</dialog>
+<style>.post-content img,.latest-post img{cursor:zoom-in} #img-zoom::backdrop{background:rgba(0,0,0,.85)}</style>
+<script>
+  (function () {
+    var d = document.getElementById('img-zoom'), big = d.querySelector('img');
+    document.querySelectorAll('.post-content img, .latest-post img').forEach(function (img) {
+      img.addEventListener('click', function () { big.src = img.src; big.alt = img.alt; d.showModal(); });
+    });
+    d.addEventListener('click', function () { d.close(); });
+  })();
+</script>
 </body>
 </html>
