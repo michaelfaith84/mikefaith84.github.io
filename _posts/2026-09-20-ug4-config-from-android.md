@@ -44,7 +44,7 @@ Very messy. There is a reader flag to turn off NDEF checks on connect. NFC Tools
 
 Raw NFC sends on tap. It's much cleaner. But you can see that the NDEF check isn't off and the same presence detection is happening—sort of. NFC Tools looks to have incorporated it at an app level. Investigation using an app I made shows that Android does this by itself as well—same reason. When you feel it buzz or it waits to TX until it "detects" a transponder—this is how. Going through AC isn't enough.
 
-Both attempts and my own failed to successfully send a magic command to the UG4, but it did give me a theory: the first message after the last select in AC _must_ be a magic command, else the transponder will reject it.
+Both attempts and my own failed to successfully send a magic command to the UG4, but they did give me a theory: the first message after the last select in AC _must_ be a magic command, else the transponder will reject it.
 
 Not to be deterred, and already working with a custom fork of react-native-nfc-manager, I played around a bit. I noticed that on `.connect()` the presence check happens and `.close()` sends HLTA. But if you do another `.connect()`, this skips the presence detection read.
 
