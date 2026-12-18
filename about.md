@@ -71,5 +71,6 @@ I contribute to some open source projects, develop tools to simplify complex tas
 
 #### Misc
 
-- [Community Biohacking Map](https://biohackingmap.com) - Increased availabilty and clarity of Bellingham, WA climbing beta
+- [Mountain Project](https://mountainproject.com) - Increased availability of local climbing beta for Bellingham, WA
+- [Community Biohacking Map](https://biohackingmap.com)
 - [MIDI Commander](https://play.google.com/store/apps/details?id=com.dangerousthings.midicommander) - A mobile app that lets you create/edit MIDI music from exisitng audio files

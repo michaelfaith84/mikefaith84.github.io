@@ -62,3 +62,7 @@ But the coupling state **must** have an impact physically. So I sped up the ADC 
 This ability to determine coupling/presence is already in common use with lf/hf tune. The NFC controller should be able to detect presence, which gives us a way to _know_ the difference between a PAK and a transponder dropping out of the connection.
 
 Industry-wide firmware-level-up?? 🤞
+
+## Addendum
+
+But of course it can't be so simple. Because transponders tend not to respond at all to commands they don't recognize rather than NAK. So, if we assume the PAK, we assume things like no response to a 1b auth on a MIFARE Ultralight (which has no auth) being successful. Which, according to AN10833, would mean it was actually an EV1. 🤬
