@@ -19,7 +19,7 @@ I contribute to some open source projects, develop tools to simplify complex tas
 #### RFID Related
 
 - [Reverse engineered the Password/PACK workings of the GTU/UG4 magic card](https://forum.dangerousthings.com/t/ug4-and-the-pack/28230)
-- [Built an appliance](http://localhost:4000/2026/06/29/apparently-im-pack-man/#molock) to bypass PACK based credential vendor locking
+- [Built an appliance](/2026/06/29/apparently-im-pack-man/#molock) to bypass PACK based credential vendor locking
 - Reverse engineered NXP's ISO15693 MUA documentation error solving a long standing tech debt issue re: ICODE DNA while enabling NTAG5 development
   - Added functionality to an old product
   - Enabled a new product (soon to be two) to reach market
@@ -29,6 +29,7 @@ I contribute to some open source projects, develop tools to simplify complex tas
 - Explored novel methods of RFID chip extraction
 - [NDEF Commander](https://play.google.com/store/apps/details?id=com.dangerousthings.ndefcommander) - Allows phones to read/write to sector 1 (ie, NTAGi2c 2k; respect the PAK) and also launch MIME records adding the ability to serve things like audio and the like from transponders
 - [Magic Commander](https://play.google.com/store/apps/details?id=com.dangerousthings.magiccommander) - Allows Android phones to configure some magic transponders including the UG4/UMC--a first.
+- [UMC/UG4 v2 Exploration](/2026/12/11/ug4-06a0-v2-overview)
 
 #### Software/Design
 
@@ -56,6 +57,9 @@ I contribute to some open source projects, develop tools to simplify complex tas
   - PACK fixes ([3361](https://github.com/RfidResearchGroup/proxmark3/pull/3361)/[3404](https://github.com/RfidResearchGroup/proxmark3/pull/3404)/[3407](https://github.com/RfidResearchGroup/proxmark3/pull/3407))
   - Booster board/field enhancer detection ([3099](https://github.com/RfidResearchGroup/proxmark3/pull/3099)/[3100](https://github.com/RfidResearchGroup/proxmark3/pull/3100))
   - ISO15693 inventory broadcast enhancements ([3369](https://github.com/RfidResearchGroup/proxmark3/pull/3369))
+  - New version of the UMC explored and documented ([4107](https://github.com/RfidResearchGroup/proxmark3/pull/4107))
+  - umc_tool configuration script ([4111](https://github.com/RfidResearchGroup/proxmark3/pull/4111))
+
 - [Evennia](https://www.evennia.com/) - Python Based MU\* Platform
   - Live typing reporting as a social interaction enhancement ([3510](https://github.com/evennia/evennia/pull/3510))
   - NAWS driven terminal content reformatting ([3498](https://github.com/evennia/evennia/pull/3498)/[3941](https://github.com/evennia/evennia/pull/3914))
@@ -73,4 +77,4 @@ I contribute to some open source projects, develop tools to simplify complex tas
 
 - [Mountain Project](https://mountainproject.com) - Increased availability of local climbing beta for Bellingham, WA
 - [Community Biohacking Map](https://biohackingmap.com)
-- [MIDI Commander](https://play.google.com/store/apps/details?id=com.dangerousthings.midicommander) - A mobile app that lets you create/edit MIDI music from exisitng audio files
+- [MIDI Commander](https://play.google.com/store/apps/details?id=com.dangerousthings.midicommander) - A mobile app that lets you create/edit MIDI music from existing audio files

@@ -78,6 +78,10 @@ nav.site-nav a:last-child {
   margin-top: 40px;
 }
 
+.footer-social {
+  text-align: center;
+}
+
 .footer-social a {
   color: rgba(255, 255, 255, 0.7);
   text-decoration: none;
@@ -91,6 +95,7 @@ nav.site-nav a:last-child {
 }
 
 .footer-copyright {
+  text-align: center;
   color: rgba(255, 255, 255, 0.5);
   font-size: 0.8em;
   margin-top: 8px;
