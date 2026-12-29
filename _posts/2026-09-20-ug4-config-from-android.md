@@ -63,3 +63,7 @@ So I set the SAK/ATQA to 0x28/0x0008 (later corrected to the appropriate SAK bit
 ![magic commander probe on android](/images/magic_commander_detection_sniff.png)
 
 This is what it looks like when the Magic Commander Android app does its magic.
+
+## Magic Commander
+
+Like so many easily articulated tasks, the PoC that led to the [Magic Commander Android app](https://play.google.com/store/apps/details?id=com.dangerousthings.magiccommander&hl=en_US&gl=US) was a bit of a cascading series of seemingly impossible barriers. Only through sniffing failed attempts across a variety of tools did I see the shape of Android's behavior. And discovered that, yet again, <a href="/2026/09/19/naming-things-is-hard/">naming things is hard</a>: .halt() would be a far better name for .close() (and easily abstracted to cover HLTB) given we are sending an HLTA a "halt" command, but that is less intuitive for those who are not familiar with NFC. The second barrier was double-edged: knowing the restrictive, licensed nature of MIFARE Classic and its implementation on transceivers strongly suggested that, given that NXP offered products that boasted ISO 14a-4 capabilities with MFC emulation, there had to have been a way to bend the rules to send arbitrary 14a-3 commands. And now you can configure your UG4/UMC on the go.
